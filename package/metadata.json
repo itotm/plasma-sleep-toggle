@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "itotm"
+            }
+        ],
+        "Id": "org.itotm.sleeptoggle",
+        "Name": "Sleep Toggle",
+        "Name[it]": "Interruttore sospensione",
+        "Description": "One-click toggle that blocks automatic sleep only, letting the screen dim and turn off normally",
+        "Description[it]": "Blocca con un clic solo la sospensione automatica: lo schermo si scurisce e si spegne come sempre",
+        "Icon": "system-suspend",
+        "Category": "System Information",
+        "License": "GPL-2.0-or-later",
+        "Version": "1.0.0",
+        "Website": "https://github.com/itotm/plasma-sleep-toggle",
+        "BugReportUrl": "https://github.com/itotm/plasma-sleep-toggle/issues"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

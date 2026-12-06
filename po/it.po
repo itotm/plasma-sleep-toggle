@@ -1,0 +1,25 @@
+# Italian translation of Sleep Toggle.
+# SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.itotm.sleeptoggle\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: package/contents/ui/main.qml
+msgid "Automatic sleep is disabled"
+msgstr "Sospensione automatica disattivata"
+
+#: package/contents/ui/main.qml
+msgid "Automatic sleep is enabled"
+msgstr "Sospensione automatica attiva"
+
+#: package/contents/ui/main.qml
+msgid "The screen can still dim and turn off. Click to allow sleep again."
+msgstr "Lo schermo si scurisce e si spegne comunque. Fai clic per riattivare la sospensione."
+
+#: package/contents/ui/main.qml
+msgid "Click to prevent the system from going to sleep."
+msgstr "Fai clic per impedire al sistema di andare in sospensione."
